@@ -1,0 +1,14 @@
+C:\Users\5m\Desktop\projekty visual studio\palidrom\palidrom\bin\Debug\net8.0\palidrom.exe
+C:\Users\5m\Desktop\projekty visual studio\palidrom\palidrom\bin\Debug\net8.0\palidrom.deps.json
+C:\Users\5m\Desktop\projekty visual studio\palidrom\palidrom\bin\Debug\net8.0\palidrom.runtimeconfig.json
+C:\Users\5m\Desktop\projekty visual studio\palidrom\palidrom\bin\Debug\net8.0\palidrom.dll
+C:\Users\5m\Desktop\projekty visual studio\palidrom\palidrom\bin\Debug\net8.0\palidrom.pdb
+C:\Users\5m\Desktop\projekty visual studio\palidrom\palidrom\obj\Debug\net8.0\palidrom.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\5m\Desktop\projekty visual studio\palidrom\palidrom\obj\Debug\net8.0\palidrom.AssemblyInfoInputs.cache
+C:\Users\5m\Desktop\projekty visual studio\palidrom\palidrom\obj\Debug\net8.0\palidrom.AssemblyInfo.cs
+C:\Users\5m\Desktop\projekty visual studio\palidrom\palidrom\obj\Debug\net8.0\palidrom.csproj.CoreCompileInputs.cache
+C:\Users\5m\Desktop\projekty visual studio\palidrom\palidrom\obj\Debug\net8.0\palidrom.dll
+C:\Users\5m\Desktop\projekty visual studio\palidrom\palidrom\obj\Debug\net8.0\refint\palidrom.dll
+C:\Users\5m\Desktop\projekty visual studio\palidrom\palidrom\obj\Debug\net8.0\palidrom.pdb
+C:\Users\5m\Desktop\projekty visual studio\palidrom\palidrom\obj\Debug\net8.0\palidrom.genruntimeconfig.cache
+C:\Users\5m\Desktop\projekty visual studio\palidrom\palidrom\obj\Debug\net8.0\ref\palidrom.dll
